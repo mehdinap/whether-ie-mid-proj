@@ -1,4 +1,3 @@
-<div dir="rtl" align="right">
 
 # هوای شهر من
 
@@ -6,9 +5,11 @@
 
 ## فایل‌های اصلی
 
-- `index.html`: ساختار صفحه
-- `style.css`: استایل‌ها و چیدمان واکنش‌گرا
-- `script.js`: منطق جستجو، دریافت داده، حافظه موقت و تغییر یکا
+<ul dir="rtl">
+  <li dir="rtl"><code>index.html</code>: ساختار صفحه</li>
+  <li dir="rtl"><code>style.css</code>: استایل‌ها و چیدمان واکنش‌گرا</li>
+  <li dir="rtl"><code>script.js</code>: منطق جستجو، دریافت داده، حافظه موقت و تغییر یکا</li>
+</ul>
 
 ## اجرا
 
@@ -35,6 +36,4 @@ python3 -m http.server 8000
 
 ## آدرس وبگاه
 
-- آدرس وبگاه: `https://mehdinap.github.io/whether-ie-mid-proj/`
-
-</div>
+- آدرس وبگاه: `https://mehdinap.github.io/whether-ie-mid-proj`
